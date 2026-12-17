@@ -1,0 +1,50 @@
+name: Add a resource
+description: Suggest a Gram tool, application, library, cookbook or article for the list.
+title: "Add: "
+labels: ["add resource"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Only the first two fields are required: the maintainers check the license, the maintenance status, the category and the wording themselves.
+
+        Please check the [scope and inclusion criteria](https://github.com/juherr/awesome-gram/blob/main/CONTRIBUTING.md#scope) first.
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: The project website, repository or article.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: relation
+    attributes:
+      label: How does it relate to Gram?
+      description: For example, it reads `.gram` files, uses the official packages, or is a cookbook written in Gram.
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Suggested category
+      description: Optional. See the categories in the README.
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: Suggested description
+      description: Optional. One factual sentence in English.
+    validations:
+      required: false
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you involved in this project?
+      description: Affiliated suggestions are welcome and reviewed like any other.
+      options:
+        - "No"
+        - "Yes, I maintain or contribute to it"
+    validations:
+      required: true

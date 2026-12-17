@@ -1,0 +1,31 @@
+name: Update or remove a resource
+description: Report a broken link, an outdated description, or an entry that no longer meets the criteria.
+title: "Update: "
+labels: ["update resource"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The name of the entry, as it appears in the README.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - Broken or redirected link
+        - Outdated or inaccurate description
+        - Wrong category
+        - Project archived, abandoned or removed
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should change? Include the new link or a source if you have one.
+    validations:
+      required: false
