@@ -1,0 +1,15 @@
+{
+  // Lint every Markdown file of the repository. markdownlint-cli2 globs with
+  // `dot: true`, so this also covers .github/ and .agents/.
+  "globs": ["**/*.md"],
+
+  "ignores": ["**/node_modules/**"],
+
+  "config": {
+    // The Awesome guidelines forbid hard-wrapping in the README, and every
+    // list entry is a single line (link, dash, description). The other
+    // Markdown files follow the same convention, so line length carries no
+    // signal here.
+    "MD013": false
+  }
+}

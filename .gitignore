@@ -1,0 +1,8 @@
+# Local tool installs and caches
+node_modules/
+.lycheecache
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/

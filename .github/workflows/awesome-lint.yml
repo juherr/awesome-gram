@@ -1,0 +1,37 @@
+name: awesome-lint
+
+# Check README.md against the sindresorhus/awesome list guidelines.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "README.md"
+      - "LICENSE"
+      - ".github/workflows/awesome-lint.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  awesome-lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # awesome-lint reads the git history to check the age of the list.
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      # The license rule asks the GitHub API which license it detected on the
+      # default branch, and the age rule fails until the repository is 30 days
+      # old. See CONTRIBUTING.md#running-the-checks-locally.
+      - name: Run awesome-lint
+        run: npx --yes awesome-lint@2.3.0
