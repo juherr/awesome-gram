@@ -99,6 +99,7 @@ Each use case names the sections of this list to read first.
 
 *Community projects. Each entry links to the source repository, where the `.gram` files can be read as real-world examples.*
 
+- [bourdakos1/recipes](https://github.com/bourdakos1/recipes) - English-language recipes, mostly breads and other baking, that use sections, named intermediates and background timers, alongside a few recipes still written in Cooklang.
 - [Carnet de cuisine](https://github.com/Bernardstanislas/cuisine) - French-language cookbook published as a static site generated with the official parser and compiler, showing aggregated quantities and make-ahead sections.
 - [Cookbook](https://github.com/antoinelucasfra/cookbook-web) - French and English cookbook website built with Quarto and gram-quarto, with an ingredient database for nutrition and a page that drafts Gram from pasted recipes.
 - [Recettes](https://github.com/mathieuouillon/recettes) - French-language recipe site built with Jekyll through the official CLI pipeline, with shared base recipes and recipe variants.
