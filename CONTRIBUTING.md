@@ -66,7 +66,7 @@ Open an issue with the [Update or remove a resource](https://github.com/juherr/a
 1. Check that the resource meets the [inclusion criteria](#inclusion-criteria) and is not already listed (see [Deduplication](#deduplication)).
 2. Edit `README.md` and add one line to the most fitting category (see [Category selection](#category-selection)).
 3. Keep the entries of the category in alphabetical order, ignoring case and leading symbols such as `@`.
-4. Run the [local checks](#running-the-checks-locally) if you can. The same checks run on every pull request.
+4. Run the [local checks](#running-the-checks-locally) if you can. The continuous integration runs them too, as described in [Running the checks locally](#running-the-checks-locally).
 5. Open a pull request and fill in the template. One resource per pull request makes reviews faster.
 
 `README.md` is the only source of truth for the catalogue: there is no data file or generator to update.
