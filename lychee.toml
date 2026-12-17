@@ -23,7 +23,11 @@ timeout = 30
 # other non-2xx status fails the check.
 accept = ["200..=299", "429"]
 
-# No URL is excluded. URLs inside code blocks are not checked (lychee's
-# default), so examples there may use placeholder domains. If a site keeps
-# rejecting automated requests, add a narrow, commented `exclude` pattern
-# for that site only, and say so in the pull request.
+# URLs inside code blocks are not checked (lychee's default), so examples
+# there may use placeholder domains. Each exclusion below is narrow and
+# commented; the excluded page must be checked by hand from time to time.
+exclude = [
+  # Reddit answers 403 to automated clients such as GitHub Actions runners.
+  # The subreddit is linked from the official Gram website.
+  '^https://www\.reddit\.com/r/gramlang/$',
+]
