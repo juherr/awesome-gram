@@ -17,7 +17,7 @@ Awesome Gram is a curated Awesome list for the [Gram](https://gram-lang.org) rec
 | `LICENSE` | CC0 1.0 Universal, for the text of the list only |
 | `lychee.toml` | Link checker configuration |
 | `.markdownlint-cli2.jsonc` | Markdown style configuration |
-| `.github/` | Issue forms, pull request template, Dependabot and the three check workflows |
+| `.github/` | Issue forms, pull request template, Dependabot and the two check workflows |
 | `.agents/skills/add-project/` | The `add-project` workflow, shared by all harnesses |
 | `.claude/skills/add-project` | Symbolic link to the directory above, for Claude Code |
 
@@ -27,9 +27,10 @@ Awesome Gram is a curated Awesome list for the [Gram](https://gram-lang.org) rec
 
 - Entries are `- [Name](url) - Description.`, one line, alphabetical within a category, with an English description that starts with a capital letter and ends with a period.
 - Descriptions are factual and written from what you verified, never copied from the project's tagline and never promotional. No stars, dates, badges or other volatile data.
-- Official sections hold only resources maintained by the Gram project. Community projects go in community sections.
+- Each section says whether its entries are official (maintained by the Gram project) or community projects. Link the main entry points of the official documentation, not its individual pages.
+- Archived or unmaintained projects are not listed in `README.md`; an indispensable one goes into a separate `ARCHIVE.md`.
 - A project appears once. Do not create a category for a single new entry unless no existing category fits; prefer a broader one.
-- Keep `## Contents` in sync with the `##` headings (except `Contributing` and `Footnotes`, which must not appear in it), and update the links of `## Start by Use Case` when a section is renamed.
+- Keep `## Contents` in sync with the `##` headings (except `Contributing` and `Footnotes`, which must not appear in it), and update the section names in `## Start by Use Case` when a section is renamed.
 
 ## Inspecting a candidate
 
@@ -67,7 +68,7 @@ lychee --config lychee.toml --offline '**/*.md'
 lychee --config lychee.toml '**/*.md'
 ```
 
-awesome-lint needs a clone of the GitHub repository with its history. Its repository rules (description, topics, detected license, age of at least 30 days) query the GitHub API and are skipped silently when the API is unreachable, so a local pass does not prove them; report that rather than hide it. Never disable a rule to get a green result. Report a check that could not run as not run, not as passed.
+awesome-lint needs a clone of the GitHub repository with its history. Its repository rules (description, topics, detected license) query the GitHub API and are skipped silently when the API is unreachable, so a local pass does not prove them; report that rather than hide it. Never disable a rule to get a green result. Report a check that could not run as not run, not as passed.
 
 ## Commits and pull requests
 

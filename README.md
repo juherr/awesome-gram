@@ -8,13 +8,13 @@ Gram is young and still evolving. Resources maintained by the Gram project are l
 
 - [Start by Use Case](#start-by-use-case)
 - [Getting Started](#getting-started)
-- [Guides](#guides)
-- [Editors and Developer Tools](#editors-and-developer-tools)
-- [Libraries and Integration](#libraries-and-integration)
-- [Applications](#applications)
+- [Editors and IDEs](#editors-and-ides)
+- [Developer Tools](#developer-tools)
+- [Libraries and SDKs](#libraries-and-sdks)
+- [Recipe Applications](#recipe-applications)
 - [Publishing](#publishing)
 - [Cookbooks and Recipe Collections](#cookbooks-and-recipe-collections)
-- [Articles](#articles)
+- [Articles and Tutorials](#articles-and-tutorials)
 - [Community](#community)
 - [Related Formats](#related-formats)
 
@@ -22,19 +22,19 @@ Gram is young and still evolving. Resources maintained by the Gram project are l
 
 Each use case names the sections of this list to read first.
 
-**Discovering Gram:** the Playground and the documentation under Getting Started, then the design decisions under Guides.
+**Discovering Gram:** the documentation and the playground under Getting Started.
 
-**Writing a first recipe:** the tutorials and the syntax cheatsheet under Getting Started, and an editor from Editors and Developer Tools.
+**Writing a first recipe:** the tutorial under Articles and Tutorials, then an editor from Editors and IDEs.
 
-**Validating a recipe:** `gram check` from the Gram CLI, or live diagnostics from the Gram language server, both under Editors and Developer Tools.
+**Validating a recipe:** `gram check` from the Gram CLI, or live diagnostics from the Gram language server, both under Developer Tools.
 
 **Publishing a cookbook:** the tools under Publishing, and the build setups of the projects under Cookbooks and Recipe Collections.
 
-**Cooking from a phone or tablet, or self-hosting a recipe reader:** the projects under Applications.
+**Cooking from a phone or tablet, or self-hosting a recipe reader:** the projects under Recipe Applications.
 
-**Importing or exporting recipes:** Schema.org Recipe under Related Formats, which the CLI and several community projects import, and the renderer under Libraries and Integration for HTML and Markdown output.
+**Importing or exporting recipes:** Schema.org Recipe under Related Formats, which `gram import` reads, and the renderer under Libraries and SDKs for HTML and Markdown output.
 
-**Building an integration:** the packages, data formats and conformance suite under Libraries and Integration.
+**Building an integration:** the packages under Libraries and SDKs, and the conformance suite under Developer Tools.
 
 **Contributing to Gram:** the forge and the channels under Community.
 
@@ -42,49 +42,39 @@ Each use case names the sections of this list to read first.
 
 *Official resources maintained by the Gram project.*
 
-- [Documentation](https://gram-lang.org/docs/) - Language reference, how-to guides, tooling reference and engine API documentation, in English and French.
+- [Documentation](https://gram-lang.org/docs/) - Language reference, tutorials, how-to guides for modular recipes, meal planning and the ingredient database, tooling reference and engine API documentation, in English and French.
 - [Example recipes](https://git.gram-lang.org/gram-lang/gram/src/branch/main/packages/docs/public/examples) - English and French recipes used by the playground, including a lemon tart that imports base recipes.
-- [Getting started](https://gram-lang.org/docs/tutorials/getting-started/) - Installation of the CLI, editor setup and compilation of a first recipe.
 - [Playground](https://gram-lang.org/play) - In-browser editor that shows the parsed syntax tree, the compiled JSON and the rendered recipe as you type.
 - [Syntax cheatsheet](https://gram-lang.org/docs/reference/syntax/cheatsheet/) - One-page summary of every sigil and modifier of the language.
-- [Your first recipe](https://gram-lang.org/docs/tutorials/first-recipe/) - Step-by-step tutorial that writes a complete lemon tart with intermediate preparations, target states and background timers.
 
-## Guides
-
-*Official resources maintained by the Gram project.*
-
-- [Design decisions](https://gram-lang.org/docs/explanation/design-decisions/) - Why the engine is deterministic and offline-first, how the language differs from Cooklang, and what the roadmap is.
-- [Ingredient database](https://gram-lang.org/docs/how-to/manage-database/) - How to sync, validate, enrich and share the local `ingredients.yaml` used for mass and nutrition calculations.
-- [Meal planning](https://gram-lang.org/docs/how-to/plan-a-meal/) - How to choose a serving time, get a run sheet of kitchen visits, print it and export it to a calendar.
-- [Modular recipes](https://gram-lang.org/docs/how-to/organize-modular-recipes/) - How to share base recipes between files with `@use` imports and yield scaling.
-- [Writing Gram programmatically](https://gram-lang.org/docs/reference/syntax/ai-generation-notes/) - Conversion checklist and common mistakes for scripts and language models that generate `.gram` files.
-
-## Editors and Developer Tools
+## Editors and IDEs
 
 *Official resources maintained by the Gram project.*
 
 - [Editor configurations](https://gram-lang.org/docs/reference/tooling/editors/) - Ready-to-adapt setups for Neovim, Helix, Emacs, Sublime Text and JetBrains IDEs, with a feature comparison per editor.
-- [Gram CLI](https://gram-lang.org/docs/reference/tooling/cli/) - Command-line tool, published on npm as `@gram-lang/cli`, to check, format, build, scale, plan, print and import recipes.
 - [Gram for VS Code](https://marketplace.visualstudio.com/items?itemName=gram-lang.gram-lang) - Extension with diagnostics, completion, formatting and a live recipe and run sheet preview, also published on [Open VSX](https://open-vsx.org/extension/gram-lang/gram-lang) for VSCodium and other compatible editors.
-- [Gram language server](https://gram-lang.org/docs/reference/tooling/language-server/) - Standard Language Server Protocol implementation, published on npm as `@gram-lang/language-server`.
-- [tree-sitter-gram](https://git.gram-lang.org/gram-lang/tree-sitter-gram) - Tree-sitter grammar and highlight queries used for Neovim, Helix and Zed.
 - [zed-gram](https://git.gram-lang.org/gram-lang/zed-gram) - Zed extension that combines Tree-sitter highlighting with the Gram language server.
 
-## Libraries and Integration
+## Developer Tools
 
-*Official resources maintained by the Gram project. The engine is written in TypeScript and published on npm under the `@gram-lang` scope.*
+*Official resources maintained by the Gram project.*
 
-- [API overview](https://gram-lang.org/docs/reference/api/) - Map of the engine packages and of how each stage passes JSON to the next, including the module resolver, formatter and localization packages.
-- [Building a custom UI](https://gram-lang.org/docs/how-to/build-custom-ui/) - Guide to consuming the compiled JSON from React, Vue or Svelte.
 - [Conformance suite](https://git.gram-lang.org/gram-lang/gram/src/branch/main/conformance) - Language-agnostic golden tests that pin the syntax tree and JSON outputs, useful to check an alternative implementation.
-- [Data formats](https://gram-lang.org/docs/reference/api/data-formats/) - Reference shapes of the syntax tree, the compiled and analyzed JSON, the run sheet and the ingredient database schema.
+- [Gram CLI](https://gram-lang.org/docs/reference/tooling/cli/) - Command-line tool, published on npm as `@gram-lang/cli`, to check, format, build, scale, plan, print and import recipes.
+- [Gram language server](https://gram-lang.org/docs/reference/tooling/language-server/) - Standard Language Server Protocol implementation, published on npm as `@gram-lang/language-server`.
+- [tree-sitter-gram](https://git.gram-lang.org/gram-lang/tree-sitter-gram) - Tree-sitter grammar and highlight queries used for Neovim, Helix and Zed.
+
+## Libraries and SDKs
+
+*Official resources maintained by the Gram project. The engine is written in TypeScript and published on npm under the `@gram-lang` scope; the [data formats reference](https://gram-lang.org/docs/reference/api/data-formats/) describes the JSON each package produces.*
+
 - [@gram-lang/analyzer](https://gram-lang.org/docs/reference/api/analyzer/) - Mass standardization, yield metrics, baker's percentages, nutrition estimates and semantic recipe diffs.
 - [@gram-lang/kitchen](https://gram-lang.org/docs/reference/api/kitchen/) - Compiler that turns the syntax tree into a recipe with a shopping list, cookware registry, scaling and task graph.
 - [@gram-lang/parser](https://gram-lang.org/docs/reference/api/parser/) - Parser that turns `.gram` source into a typed syntax tree and exports the TextMate grammar.
 - [@gram-lang/renderer](https://gram-lang.org/docs/reference/api/renderer/) - Renders recipes and run sheets to HTML, print HTML, Markdown and plain text.
 - [@gram-lang/scheduler](https://gram-lang.org/docs/reference/api/scheduler/) - Backward scheduling engine that places tasks on a calendar and groups them into run sheets.
 
-## Applications
+## Recipe Applications
 
 *Community projects.*
 
@@ -106,20 +96,19 @@ Each use case names the sections of this list to read first.
 - [Cookbook](https://github.com/antoinelucasfra/cookbook-web) - French and English cookbook website built with Quarto and gram-quarto, with an ingredient database for nutrition and a page that drafts Gram from pasted recipes.
 - [Recettes](https://github.com/mathieuouillon/recettes) - French-language recipe site built with Jekyll through the official CLI pipeline, with shared base recipes and recipe variants.
 
-## Articles
+## Articles and Tutorials
 
 *Official resources maintained by the Gram project.*
 
 - [From text markup to a compiler](https://gram-lang.org/blog/2026-08-22-from-markup-to-dsl) - How the limits of simple recipe markup led from Cooklang to a compiled language.
-- [Why Gram doesn't have a Cooking for Engineers view](https://gram-lang.org/blog/2026-12-07-cooking-for-engineers-view) - Why generating tabular recipe diagrams for arbitrary recipes is harder than it looks.
 - [Why Gram generates your ingredient database](https://gram-lang.org/blog/2026-08-16-why-gram-generates-database) - Why Gram builds a per-user ingredient database instead of bundling a nutrition dataset.
 - [Why Gram schedules your kitchen in visits](https://gram-lang.org/blog/2026-11-19-cooking-in-visits-run-sheet) - Design story of the run sheet that groups active work into kitchen visits.
+- [Your first recipe](https://gram-lang.org/docs/tutorials/first-recipe/) - Step-by-step tutorial that writes a complete lemon tart with intermediate preparations, target states and background timers.
 
 ## Community
 
 *Official channels of the Gram project.*
 
-- [Contributing guide](https://git.gram-lang.org/gram-lang/gram/src/branch/main/CONTRIBUTING.md) - How to report issues, propose changes and set up the monorepo.
 - [Discord](https://discord.gg/nsCBkhjuAR) - Community chat server linked from the official website.
 - [Gram forge](https://git.gram-lang.org/gram-lang) - Canonical home of the Gram repositories, issues and pull requests; the GitHub and Codeberg repositories are read-only mirrors.
 - [Open Collective](https://opencollective.com/gram-lang) - Financial support for the project.

@@ -3,7 +3,7 @@ name: add-project
 description: >-
   Add a resource (repository, application, website, library, cookbook or
   article) to the Awesome Gram list, or handle an "Add a resource" issue. Use it
-  for requests such as "Add https://github.com/example/project to the list".
+  for requests such as "Add <repository URL> to the list".
   It inspects the resource, checks its relevance to Gram, public access,
   duplicates and canonical URL, picks a category, writes a factual English
   description, edits README.md and runs the checks.
@@ -15,7 +15,7 @@ The list is hand-written in `README.md`. `AGENTS.md` holds the rules for agents 
 
 ## 1. Inspect the resource
 
-Open the URL and read the README or main page, not only its one-line description. For a repository, clone it with plain `git clone` (without credentials) and look at its files. Note what it does, who maintains it and what it actually ships today.
+Open the URL and read the README or main page, not only its one-line description. For a repository, browse its files on the forge. Clone it with plain `git clone` (without credentials) only when the web view is not enough, for example to search the code or read many files. Note what it does, who maintains it and what it actually ships today.
 
 ## 2. Determine its relevance to Gram
 
@@ -23,7 +23,7 @@ Look for evidence: `.gram` files, a dependency on `@gram-lang/*` packages, code 
 
 ## 3. Check public accessibility
 
-The resource must be reachable without signing in. A repository that a signed-out `git ls-remote` cannot read is private: stop, and do not mention its name or URL anywhere in the repository.
+The resource must be reachable without signing in. Check it with a signed-out request to its page, and for a repository with a signed-out `git ls-remote`. A failure alone does not prove that it is private: it can also be a network error, rate limiting or an authentication prompt for a URL that is mistyped or has moved. Retry, and check the owner's public profile or project list. If the resource still cannot be read signed out, treat it as private: stop, and do not mention its name or URL anywhere in the repository.
 
 ## 4. Check duplicates and mirrors
 
@@ -35,15 +35,15 @@ Use the name and capitalization the project uses for itself. Link to its main we
 
 ## 6. Choose the category
 
-Use the category table in `CONTRIBUTING.md#category-selection`. Official sections are only for resources maintained by the Gram project. Prefer an existing category to a new one.
+Use the category table in `CONTRIBUTING.md#category-selection`. Each section says whether it holds official or community resources; official ones are maintained by the Gram project. Prefer an existing category to a new one, and do not create empty categories. Do not add individual pages of the official documentation: the list links to its main entry points only.
 
 ## 7. Write the description
 
-One English sentence that starts with a capital letter and ends with a period. Say what it does and what sets it apart; mention the language of the recipes when it is not English; state real limitations (experimental, archived, partial language support). Check the license before calling it open source. No marketing words, no stars, no dates, nothing copied from the project's tagline.
+One English sentence that starts with a capital letter and ends with a period. Say what it does and what sets it apart; mention the language of the recipes when it is not English; state real limitations (experimental, partial language support). Archived or unmaintained projects do not go into `README.md`; see `CONTRIBUTING.md#experimental-archived-and-unmaintained-resources`. Check the license before calling it open source. No marketing words, no stars, no dates, nothing copied from the project's tagline.
 
 ## 8. Edit the README
 
-Insert the line in alphabetical order (ignoring case) in the chosen category. If you created or renamed a section, update `## Contents` and the anchors used in `## Start by Use Case`.
+Insert the line in alphabetical order (ignoring case) in the chosen category. If you created or renamed a section, update `## Contents` and the section names used in `## Start by Use Case`.
 
 ## 9. Validate
 

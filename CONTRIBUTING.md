@@ -47,11 +47,13 @@ The list does not include:
 - private resources, or anything that requires an account to see;
 - features that a project only plans, or claims without evidence.
 
-## Experimental and archived resources
+## Experimental, archived and unmaintained resources
 
-Experimental or archived projects can be included selectively, when they remain useful, for example as the only tool of their kind or as a reference implementation. Their description then states the limitation, such as "Experimental" or "Archived", or names the part of the language they do not support.
+An experimental project that is maintained and usable can be listed. Its description states the limitation, such as "Experimental", or names the part of the language it does not support.
 
-When a listed project is archived, deleted or abandoned, open an [update issue](https://github.com/juherr/awesome-gram/issues/new?template=update-resource.yml). The entry is then updated or removed.
+Archived and unmaintained projects are not listed in `README.md`. If one remains indispensable, for example as the only tool of its kind or as a reference implementation, it goes into a separate `ARCHIVE.md` file, which is created when the first such resource needs it.
+
+When a listed project is archived, deleted or abandoned, open an [update issue](https://github.com/juherr/awesome-gram/issues/new?template=update-resource.yml). The entry is then removed from `README.md`, or moved to `ARCHIVE.md` if it is still indispensable.
 
 ## Suggest a resource
 
@@ -66,7 +68,7 @@ Open an issue with the [Update or remove a resource](https://github.com/juherr/a
 1. Check that the resource meets the [inclusion criteria](#inclusion-criteria) and is not already listed (see [Deduplication](#deduplication)).
 2. Edit `README.md` and add one line to the most fitting category (see [Category selection](#category-selection)).
 3. Keep the entries of the category in alphabetical order, ignoring case and leading symbols such as `@`.
-4. Run the [local checks](#running-the-checks-locally) if you can. The continuous integration runs them too, as described in [Running the checks locally](#running-the-checks-locally).
+4. Run the [local checks](#running-the-checks-locally) if you can. The continuous integration runs all of them except the external link check.
 5. Open a pull request and fill in the template. One resource per pull request makes reviews faster.
 
 `README.md` is the only source of truth for the catalogue: there is no data file or generator to update.
@@ -94,20 +96,22 @@ Choose the category by what a reader wants to do, not by the technology used.
 
 | Category | Holds |
 | --- | --- |
-| Getting Started | Official entry points: website, documentation, tutorials, playground, examples |
-| Guides | Official how-to guides and explanations |
-| Editors and Developer Tools | The CLI, editor extensions, syntax highlighting and the language server |
-| Libraries and Integration | Libraries, data format references and test suites for developers |
-| Applications | Web, mobile, desktop and self-hosted applications for reading or managing recipes |
+| Getting Started | Main entry points: documentation, playground, syntax cheatsheet, example recipes |
+| Editors and IDEs | Editor extensions and editor configurations |
+| Developer Tools | The CLI, the language server, grammars and test suites |
+| Libraries and SDKs | Libraries and packages for building on Gram |
+| Recipe Applications | Web, mobile, desktop and self-hosted applications for reading or managing recipes |
 | Publishing | Tools that turn Gram recipes into websites, documents or print |
 | Cookbooks and Recipe Collections | Published cookbooks and repositories of real-world `.gram` recipes |
-| Articles | Articles, tutorials and talks about Gram |
+| Articles and Tutorials | Articles, tutorials and talks about Gram |
 | Community | Places to ask questions, discuss and contribute |
 | Related Formats | Other recipe formats and standards that Gram tools import or export |
 
-Official sections only hold resources maintained by the Gram project. A community project always goes into a community section, even when it is closely related to an official one.
+The list links to the main entry points of the official documentation, not to each of its pages: individual how-to guides and reference pages are reached from the documentation itself. Its value lies in what exists outside the Gram repositories.
 
-Each resource appears once. When a project fits several categories, use the one that matches its main purpose. A new category is created only when at least two or three resources need it.
+Each section says whether its entries are official resources maintained by the Gram project or community projects. When the first community resource joins a section that only holds official resources, the note of the section is updated to say which entries are official.
+
+Each resource appears once. When a project fits several categories, use the one that matches its main purpose. A new category is created only when at least two or three resources need it; there are no empty categories. For example, an Importers and Converters category, distinct from Publishing, will be created once there are tools that convert other formats to Gram.
 
 ## Deduplication
 
@@ -140,9 +144,9 @@ lychee --config lychee.toml --offline '**/*.md'
 lychee --config lychee.toml '**/*.md'
 ```
 
-Some awesome-lint rules read the repository from the GitHub API: they check its description, its `awesome` and `awesome-list` topics, the license that GitHub detects on the default branch, and its age, which must be at least 30 days. Without access to the API these rules are skipped silently; on a fork they check the fork. The repository age rule fails until the list is 30 days old. Every other rule works offline.
+Some awesome-lint rules read the repository from the GitHub API: they check its description, its `awesome` and `awesome-list` topics and the license that GitHub detects on the default branch. Without access to the API these rules are skipped silently; on a fork they check the fork. Every other rule works offline. awesome-lint 2.3.0 does not check the age of the repository, but [sindresorhus/awesome](https://github.com/sindresorhus/awesome/blob/main/pull_request_template.md) still requires a list to be at least 30 days old before it is submitted.
 
-The continuous integration runs the same commands, but not all of them on every pull request: markdownlint runs when a Markdown file changes, awesome-lint only when `README.md` or `LICENSE` changes, and the offline link check always. The external link check runs every week and on demand; on a pull request that changes `README.md` it only reports broken links without failing. Run the external check yourself before opening a pull request that adds or changes links.
+The continuous integration runs markdownlint, awesome-lint and the offline link check on every pull request, and they must pass. The external link check runs every week and on demand, not on pull requests: run it yourself before opening a pull request that adds or changes links.
 
 ## License
 
