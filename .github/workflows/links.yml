@@ -1,0 +1,33 @@
+name: links
+
+# Check every external URL with lychee.toml, every week and on demand. It
+# does not run on pull requests, because a remote site can be down for
+# reasons unrelated to the change: run it locally before adding links.
+on:
+  schedule:
+    # Every Monday at 06:17 UTC.
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  external-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check all links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          lycheeVersion: v0.24.2
+          args: --config lychee.toml './**/*.md'
+          fail: true
+          jobSummary: true
+          # The action passes the job's read-only token to lychee by default,
+          # which avoids GitHub's anonymous rate limit. No other secret is used.

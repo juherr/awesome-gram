@@ -1,0 +1,72 @@
+name: lint
+
+# Checks that run on every pull request and on main. They are deterministic
+# and block the merge when they fail:
+# - markdownlint: style of every Markdown file (.markdownlint-cli2.jsonc);
+# - awesome-lint: README.md against the sindresorhus/awesome guidelines;
+# - internal links: relative files and section anchors, offline (lychee.toml).
+# External links are checked by links.yml.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  markdownlint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      - name: Run markdownlint
+        run: npx --yes markdownlint-cli2@0.24.2
+
+  awesome-lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # awesome-lint expects a clone of the repository with its history.
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      # The repository rules query the GitHub API: description, "awesome" and
+      # "awesome-list" topics, and detected license.
+      # See CONTRIBUTING.md#running-the-checks-locally.
+      - name: Run awesome-lint
+        run: npx --yes awesome-lint@2.3.0
+
+  internal-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check internal links and anchors
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          lycheeVersion: v0.24.2
+          args: --config lychee.toml --offline './**/*.md'
+          fail: true
+          jobSummary: true

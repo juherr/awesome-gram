@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions about the Gram language or its official tools
+    url: https://git.gram-lang.org/gram-lang/gram/issues
+    about: Bugs and questions about Gram itself belong on the Gram forge, not in this list.

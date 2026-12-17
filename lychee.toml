@@ -1,0 +1,33 @@
+# Link checker configuration, shared by local runs and .github/workflows/links.yml.
+# See CONTRIBUTING.md#running-the-checks-locally for the commands.
+
+# Report the status of every link, but keep the output readable.
+verbose = "warn"
+no_progress = true
+
+# Also check Markdown under .github/ and .agents/.
+hidden = true
+
+# Check anchors such as README.md#getting-started and #start-by-use-case.
+include_fragments = "full"
+
+# Be gentle with the sites this list links to: few parallel requests, a few
+# retries with a pause for transient failures, and a generous timeout.
+max_concurrency = 4
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+
+# 429 means "too many requests": the page exists but the site rate-limited
+# the checker. It is accepted so that a busy run does not fail on it; every
+# other non-2xx status fails the check.
+accept = ["200..=299", "429"]
+
+# URLs inside code blocks are not checked (lychee's default), so examples
+# there may use placeholder domains. Each exclusion below is narrow and
+# commented; the excluded page must be checked by hand from time to time.
+exclude = [
+  # Reddit answers 403 to automated clients such as GitHub Actions runners.
+  # The subreddit is linked from the official Gram website.
+  '^https://www\.reddit\.com/r/gramlang/$',
+]
