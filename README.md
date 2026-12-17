@@ -20,23 +20,28 @@ Gram is young and still evolving. Resources maintained by the Gram project are l
 
 ## Start by Use Case
 
-Each use case points to entries further down this list.
+Each use case names the sections of this list to read first.
 
-- **Discover Gram:** read [What is Gram?](https://gram-lang.org/docs/explanation/philosophy/), then try the [Playground](https://gram-lang.org/play) without installing anything.
-- **Write a first recipe:** follow [Getting Started](#getting-started) and install an editor from [Editors and Developer Tools](#editors-and-developer-tools).
-- **Validate a recipe:** run `gram check` from the [Gram CLI](https://gram-lang.org/docs/reference/tooling/cli/), or get live diagnostics from the [Gram language server](https://gram-lang.org/docs/reference/tooling/language-server/).
-- **Publish a cookbook:** render recipes with the [Publishing](#publishing) tools, and study the build setups of the [Cookbooks and Recipe Collections](#cookbooks-and-recipe-collections).
-- **Cook from a phone or tablet:** use one of the [Applications](#applications), several of which are designed for reading at the counter.
-- **Self-host a recipe reader:** run [amstram](https://github.com/almarzn/amstram) on your own server.
-- **Import or export recipes:** see [Related Formats](#related-formats) for Schema.org Recipe data, which the CLI and several applications import.
-- **Build an integration:** start from [Libraries and Integration](#libraries-and-integration).
-- **Contribute to Gram:** see [Community](#community).
+**Discovering Gram:** the Playground and the documentation under Getting Started, then the design decisions under Guides.
+
+**Writing a first recipe:** the tutorials and the syntax cheatsheet under Getting Started, and an editor from Editors and Developer Tools.
+
+**Validating a recipe:** `gram check` from the Gram CLI, or live diagnostics from the Gram language server, both under Editors and Developer Tools.
+
+**Publishing a cookbook:** the tools under Publishing, and the build setups of the projects under Cookbooks and Recipe Collections.
+
+**Cooking from a phone or tablet, or self-hosting a recipe reader:** the projects under Applications.
+
+**Importing or exporting recipes:** Schema.org Recipe under Related Formats, which the CLI and several community projects import, and the renderer under Libraries and Integration for HTML and Markdown output.
+
+**Building an integration:** the packages, data formats and conformance suite under Libraries and Integration.
+
+**Contributing to Gram:** the forge and the channels under Community.
 
 ## Getting Started
 
 *Official resources maintained by the Gram project.*
 
-- [Gram website](https://gram-lang.org) - Project home with an overview of the language, its tools and its release notes.
 - [Documentation](https://gram-lang.org/docs/) - Language reference, how-to guides, tooling reference and engine API documentation, in English and French.
 - [Playground](https://gram-lang.org/play) - In-browser editor that shows the parsed syntax tree, the compiled JSON and the rendered recipe as you type.
 - [Getting started](https://gram-lang.org/docs/tutorials/getting-started/) - Installation of the CLI, editor setup and compilation of a first recipe.
