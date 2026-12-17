@@ -30,8 +30,9 @@ jobs:
         with:
           node-version: "22"
 
-      # The license rule asks the GitHub API which license it detected on the
-      # default branch, and the age rule fails until the repository is 30 days
-      # old. See CONTRIBUTING.md#running-the-checks-locally.
+      # The repository rules query the GitHub API: description, "awesome" and
+      # "awesome-list" topics, detected license, and an age of at least 30
+      # days, so this job fails until the list is 30 days old.
+      # See CONTRIBUTING.md#running-the-checks-locally.
       - name: Run awesome-lint
         run: npx --yes awesome-lint@2.3.0

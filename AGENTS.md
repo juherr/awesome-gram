@@ -67,7 +67,7 @@ lychee --config lychee.toml --offline '**/*.md'
 lychee --config lychee.toml '**/*.md'
 ```
 
-awesome-lint needs a clone of the GitHub repository with its history. Its license and repository age rules depend on GitHub's view of the default branch, so a failure of only those rules on a fresh repository or a fork is expected; report it rather than hide it. Never disable a rule to get a green result. Report a check that could not run as not run, not as passed.
+awesome-lint needs a clone of the GitHub repository with its history. Its repository rules (description, topics, detected license, age of at least 30 days) query the GitHub API and are skipped silently when the API is unreachable, so a local pass does not prove them; report that rather than hide it. Never disable a rule to get a green result. Report a check that could not run as not run, not as passed.
 
 ## Commits and pull requests
 

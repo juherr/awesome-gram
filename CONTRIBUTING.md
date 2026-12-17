@@ -140,7 +140,7 @@ lychee --config lychee.toml --offline '**/*.md'
 lychee --config lychee.toml '**/*.md'
 ```
 
-Some awesome-lint rules need the GitHub repository itself: the license rule reads the license that GitHub detects on the default branch, and the repository age rule fails until the repository is 30 days old. A failure of those rules on a fresh clone or a fork is expected; every other rule applies.
+Some awesome-lint rules read the repository from the GitHub API: they check its description, its `awesome` and `awesome-list` topics, the license that GitHub detects on the default branch, and its age, which must be at least 30 days. Without access to the API these rules are skipped silently; on a fork they check the fork. The repository age rule fails until the list is 30 days old. Every other rule works offline.
 
 The continuous integration runs the same commands: awesome-lint and markdownlint on pull requests, the offline link check on pull requests, and the full link check every week and when the README changes.
 
