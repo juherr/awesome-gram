@@ -139,6 +139,7 @@ Each use case names the sections of this list to read first.
 *Related projects, not Gram projects: none of them reads or writes Gram today. They publish, index or federate structured recipes over open protocols such as ActivityPub, AT Protocol and Atom or RSS feeds, which makes them concrete targets for future Gram import and export.*
 
 - [Cookifed](https://cookifed.dev/) - AGPL-licensed, self-hostable recipe notebook and cooking tracker whose instances share recipes over ActivityPub, with a documented REST API but no documented import or export of a structured recipe format.
+- [Cooklang Federation](https://github.com/cooklang/federation) - [Specification](https://github.com/cooklang/federation/blob/main/spec.md) for publishing Cooklang recipes in Atom or RSS feeds, with a GPL-licensed crawler and search service that runs the [public index](https://recipes.cooklang.org/); it indexes `.cook` files only.
 
 ## Contributing
 
