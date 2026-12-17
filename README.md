@@ -41,7 +41,7 @@ Each use case names the sections of this list to read first.
 
 **Building an integration:** the packages under Libraries and SDKs, including the module package for recipes split across files with `@use`, and the conformance suite under Developer Tools.
 
-**Sharing recipes across applications and servers:** the specifications and applications under Recipe Federation and Interoperability, which exchange structured recipes but do not read Gram yet.
+**Sharing recipes across applications and servers:** the specifications and applications under Recipe Federation and Interoperability, which exchange structured recipes but have no publicly documented Gram support.
 
 **Contributing to Gram:** the forge and the channels under Community.
 
@@ -136,7 +136,7 @@ Each use case names the sections of this list to read first.
 
 ## Recipe Federation and Interoperability
 
-*Related projects, not Gram projects: none of them reads or writes Gram today. They publish, index or federate structured recipes over open protocols such as ActivityPub, AT Protocol and Atom or RSS feeds, which makes them concrete targets for future Gram import and export.*
+*Related projects, not Gram projects: no direct Gram support has been publicly documented for them. They publish, index or federate structured recipes over open protocols such as ActivityPub, AT Protocol and Atom or RSS feeds, which makes them concrete targets for future Gram import and export.*
 
 - [Cookifed](https://cookifed.dev/) - AGPL-licensed, self-hostable recipe notebook and cooking tracker whose instances share recipes over ActivityPub, with a documented REST API but no documented import or export of a structured recipe format.
 - [Cooklang Federation](https://github.com/cooklang/federation) - [Specification](https://github.com/cooklang/federation/blob/main/spec.md) for publishing Cooklang recipes in Atom or RSS feeds, with a GPL-licensed crawler and search service that runs the [public index](https://recipes.cooklang.org/); it indexes `.cook` files only.
