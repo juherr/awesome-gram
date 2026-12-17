@@ -36,7 +36,7 @@ Each use case names the sections of this list to read first.
 
 **Importing or exporting recipes:** Schema.org Recipe under Related Formats, which `gram import` reads, and the renderer under Libraries and SDKs for HTML and Markdown output.
 
-**Building an integration:** the packages under Libraries and SDKs, and the conformance suite under Developer Tools.
+**Building an integration:** the packages under Libraries and SDKs, including the module package for recipes split across files with `@use`, and the conformance suite under Developer Tools.
 
 **Contributing to Gram:** the forge and the channels under Community.
 
@@ -72,6 +72,7 @@ Each use case names the sections of this list to read first.
 
 - [@gram-lang/analyzer](https://gram-lang.org/docs/reference/api/analyzer/) - Mass standardization, yield metrics, baker's percentages, nutrition estimates and semantic recipe diffs.
 - [@gram-lang/kitchen](https://gram-lang.org/docs/reference/api/kitchen/) - Compiler that turns the syntax tree into a recipe with a shopping list, cookware registry, scaling and task graph.
+- [@gram-lang/modules](https://gram-lang.org/docs/reference/api/modules/) - Resolves `@use` imports into a module graph with cycle detection, renames intermediates to avoid collisions and composes imported recipes into a single syntax tree before compilation.
 - [@gram-lang/parser](https://gram-lang.org/docs/reference/api/parser/) - Parser that turns `.gram` source into a typed syntax tree and exports the TextMate grammar.
 - [@gram-lang/renderer](https://gram-lang.org/docs/reference/api/renderer/) - Renders recipes and run sheets to HTML, print HTML, Markdown and plain text.
 - [@gram-lang/scheduler](https://gram-lang.org/docs/reference/api/scheduler/) - Backward scheduling engine that places tasks on a calendar and groups them into run sheets.
