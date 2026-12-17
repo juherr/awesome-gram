@@ -140,6 +140,7 @@ Each use case names the sections of this list to read first.
 
 - [Cookifed](https://cookifed.dev/) - AGPL-licensed, self-hostable recipe notebook and cooking tracker whose instances share recipes over ActivityPub, with a documented REST API but no documented import or export of a structured recipe format.
 - [Cooklang Federation](https://github.com/cooklang/federation) - [Specification](https://github.com/cooklang/federation/blob/main/spec.md) for publishing Cooklang recipes in Atom or RSS feeds, with a GPL-licensed crawler and search service that runs the [public index](https://recipes.cooklang.org/); it indexes `.cook` files only.
+- [Pantry Host](https://pantryhost.app/) - MIT-licensed, self-hostable kitchen app for recipes, menus, pantry and grocery lists that imports and publishes recipes and menus as Recipe Exchange records over AT Protocol, imports recipes from the Cooklang Federation index and exports HTML with Schema.org metadata.
 
 ## Contributing
 
