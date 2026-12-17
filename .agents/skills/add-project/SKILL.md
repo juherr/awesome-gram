@@ -47,7 +47,7 @@ Insert the line in alphabetical order (ignoring case) in the chosen category. If
 
 ## 9. Validate
 
-Run the commands listed in `CONTRIBUTING.md#running-the-checks-locally`. Fix real problems; never disable a rule to pass. awesome-lint's license and repository age rules depend on GitHub and may fail outside the main repository: say so instead of hiding it.
+Run the commands listed in `CONTRIBUTING.md#running-the-checks-locally`. Fix real problems; never disable a rule to pass. awesome-lint's repository rules (description, topics, detected license) query the GitHub API: they are skipped silently when it is unreachable and check the fork when run from one. Say so instead of hiding it.
 
 ## 10. Report
 
