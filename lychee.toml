@@ -5,6 +5,9 @@
 verbose = "warn"
 no_progress = true
 
+# Also check Markdown under .github/ and .agents/.
+hidden = true
+
 # Check anchors such as README.md#getting-started and #start-by-use-case.
 include_fragments = "full"
 

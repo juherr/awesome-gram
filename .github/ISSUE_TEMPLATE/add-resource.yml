@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for the suggestion. Only the first two fields are required: the maintainers check the license, the maintenance status, the category and the wording themselves.
+        Thanks for the suggestion. Only three answers are required: the link, how it relates to Gram, and whether you are involved in the project. The maintainers check the license, the maintenance status, the category and the wording themselves.
 
         Please check the [scope and inclusion criteria](https://github.com/juherr/awesome-gram/blob/main/CONTRIBUTING.md#scope) first.
   - type: input

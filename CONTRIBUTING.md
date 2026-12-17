@@ -55,7 +55,7 @@ When a listed project is archived, deleted or abandoned, open an [update issue](
 
 ## Suggest a resource
 
-Open an issue with the [Add a resource](https://github.com/juherr/awesome-gram/issues/new?template=add-resource.yml) form. Only the link and a sentence on how the resource relates to Gram are required. The maintainers look up the rest: the license, the maintenance status, the best category and the wording of the description.
+Open an issue with the [Add a resource](https://github.com/juherr/awesome-gram/issues/new?template=add-resource.yml) form. Three answers are required: the link, a sentence on how the resource relates to Gram, and whether you are involved in the project. The maintainers look up the rest: the license, the maintenance status, the best category and the wording of the description.
 
 ## Update an entry or report a broken link
 
@@ -65,7 +65,7 @@ Open an issue with the [Update or remove a resource](https://github.com/juherr/a
 
 1. Check that the resource meets the [inclusion criteria](#inclusion-criteria) and is not already listed (see [Deduplication](#deduplication)).
 2. Edit `README.md` and add one line to the most fitting category (see [Category selection](#category-selection)).
-3. Keep the entries of the category in alphabetical order, ignoring case.
+3. Keep the entries of the category in alphabetical order, ignoring case and leading symbols such as `@`.
 4. Run the [local checks](#running-the-checks-locally) if you can. The same checks run on every pull request.
 5. Open a pull request and fill in the template. One resource per pull request makes reviews faster.
 
@@ -142,7 +142,7 @@ lychee --config lychee.toml '**/*.md'
 
 Some awesome-lint rules read the repository from the GitHub API: they check its description, its `awesome` and `awesome-list` topics, the license that GitHub detects on the default branch, and its age, which must be at least 30 days. Without access to the API these rules are skipped silently; on a fork they check the fork. The repository age rule fails until the list is 30 days old. Every other rule works offline.
 
-The continuous integration runs the same commands: awesome-lint and markdownlint on pull requests, the offline link check on pull requests, and the full link check every week and when the README changes.
+The continuous integration runs the same commands, but not all of them on every pull request: markdownlint runs when a Markdown file changes, awesome-lint only when `README.md` or `LICENSE` changes, and the offline link check always. The external link check runs every week and on demand; on a pull request that changes `README.md` it only reports broken links without failing. Run the external check yourself before opening a pull request that adds or changes links.
 
 ## License
 
