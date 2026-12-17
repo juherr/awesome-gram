@@ -35,7 +35,7 @@ Use the name and capitalization the project uses for itself. Link to its main we
 
 ## 6. Choose the category
 
-Use the category table in `CONTRIBUTING.md#category-selection`. Each section says whether it holds official or community resources; official ones are maintained by the Gram project. Prefer an existing category to a new one, and do not create empty categories. Do not add individual pages of the official documentation: the list links to its main entry points only.
+Use the category table in `CONTRIBUTING.md#category-selection`. Each section says whether it holds official or community resources; official ones are maintained by the Gram project. Prefer an existing category to a new one, and do not create empty categories. Do not add individual pages of the official documentation: the list links to its main entry points only, as defined in that section.
 
 ## 7. Write the description
 
@@ -47,7 +47,7 @@ Insert the line in alphabetical order (ignoring case) in the chosen category. If
 
 ## 9. Validate
 
-Run the commands listed in `CONTRIBUTING.md#running-the-checks-locally`. Fix real problems; never disable a rule to pass. awesome-lint's repository rules (description, topics, detected license) query the GitHub API: they are skipped silently when it is unreachable and check the fork when run from one. Say so instead of hiding it.
+Run the commands listed in `CONTRIBUTING.md#running-the-checks-locally`. Fix real problems; never disable a rule to pass. awesome-lint's repository rules (description, topics, detected license) query the GitHub API: they are skipped silently when it is unreachable, and they check the repository of the remote that the current branch tracks. Say so instead of hiding it.
 
 ## 10. Report
 

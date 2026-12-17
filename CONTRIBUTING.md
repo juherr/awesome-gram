@@ -107,7 +107,7 @@ Choose the category by what a reader wants to do, not by the technology used.
 | Community | Places to ask questions, discuss and contribute |
 | Related Formats | Other recipe formats and standards that Gram tools import or export |
 
-The list links to the main entry points of the official documentation, not to each of its pages: individual how-to guides and reference pages are reached from the documentation itself. Its value lies in what exists outside the Gram repositories.
+The list links to the main entry points of the official documentation, not to each of its pages. Entry points are the documentation home, the first tutorial, the syntax cheatsheet and the page that documents each official tool, editor setup or package. Individual how-to guides, explanations and other reference pages are reached from the documentation itself. Its value lies in what exists outside the Gram repositories.
 
 Each section says whether its entries are official resources maintained by the Gram project or community projects. When the first community resource joins a section that only holds official resources, the note of the section is updated to say which entries are official.
 
@@ -144,7 +144,7 @@ lychee --config lychee.toml --offline '**/*.md'
 lychee --config lychee.toml '**/*.md'
 ```
 
-Some awesome-lint rules read the repository from the GitHub API: they check its description, its `awesome` and `awesome-list` topics and the license that GitHub detects on the default branch. Without access to the API these rules are skipped silently; on a fork they check the fork. Every other rule works offline. awesome-lint 2.3.0 does not check the age of the repository, but [sindresorhus/awesome](https://github.com/sindresorhus/awesome/blob/main/pull_request_template.md) still requires a list to be at least 30 days old before it is submitted.
+Some awesome-lint rules read the repository from the GitHub API: they check its description, its `awesome` and `awesome-list` topics and the license that GitHub detects on the default branch. They check the repository behind the push URL of the remote that the current branch tracks (`origin` when it tracks none), so a branch of a fork that tracks the upstream repository is checked against upstream. Without access to the API these rules are skipped silently. Every other rule works offline. awesome-lint 2.3.0 does not check the age of the repository, but [sindresorhus/awesome](https://github.com/sindresorhus/awesome/blob/main/pull_request_template.md) still requires a list to be at least 30 days old before it is submitted.
 
 The continuous integration runs markdownlint, awesome-lint and the offline link check on every pull request, and they must pass. The external link check runs every week and on demand, not on pull requests: run it yourself before opening a pull request that adds or changes links.
 

@@ -66,7 +66,7 @@ Each use case names the sections of this list to read first.
 
 ## Libraries and SDKs
 
-*Official resources maintained by the Gram project. The engine is written in TypeScript and published on npm under the `@gram-lang` scope; the [data formats reference](https://gram-lang.org/docs/reference/api/data-formats/) describes the JSON each package produces.*
+*Official resources maintained by the Gram project. The engine is written in TypeScript and published on npm under the `@gram-lang` scope; the [data formats reference](https://gram-lang.org/docs/reference/api/data-formats/) describes the main structured data formats.*
 
 - [@gram-lang/analyzer](https://gram-lang.org/docs/reference/api/analyzer/) - Mass standardization, yield metrics, baker's percentages, nutrition estimates and semantic recipe diffs.
 - [@gram-lang/kitchen](https://gram-lang.org/docs/reference/api/kitchen/) - Compiler that turns the syntax tree into a recipe with a shopping list, cookware registry, scaling and task graph.

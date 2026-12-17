@@ -27,7 +27,7 @@ Awesome Gram is a curated Awesome list for the [Gram](https://gram-lang.org) rec
 
 - Entries are `- [Name](url) - Description.`, one line, alphabetical within a category, with an English description that starts with a capital letter and ends with a period.
 - Descriptions are factual and written from what you verified, never copied from the project's tagline and never promotional. No stars, dates, badges or other volatile data.
-- Each section says whether its entries are official (maintained by the Gram project) or community projects. Link the main entry points of the official documentation, not its individual pages.
+- Each section says whether its entries are official (maintained by the Gram project) or community projects. Link only the main entry points of the official documentation, as defined in `CONTRIBUTING.md#category-selection`.
 - Archived or unmaintained projects are not listed in `README.md`; an indispensable one goes into a separate `ARCHIVE.md`.
 - A project appears once. Do not create a category for a single new entry unless no existing category fits; prefer a broader one.
 - Keep `## Contents` in sync with the `##` headings (except `Contributing` and `Footnotes`, which must not appear in it), and update the section names in `## Start by Use Case` when a section is renamed.
