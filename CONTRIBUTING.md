@@ -8,23 +8,29 @@ Please note that this project follows the usual etiquette of open source project
 
 ## Scope
 
-Awesome Gram is a curated entry point to the [Gram](https://gram-lang.org) recipe language and its ecosystem. It lists resources that help people write, edit, validate, publish, exchange or cook from recipes written in Gram, and resources that help developers build on Gram.
+Awesome Gram focuses on the [Gram](https://gram-lang.org) recipe language and its ecosystem. It also includes selected open standards, protocols and applications that enable recipe portability, decentralized publishing, discovery and federation. Related projects do not need to support Gram directly, but must provide a concrete and relevant interoperability opportunity for structured recipes, and their current level of Gram support must be stated accurately.
 
-The list stays focused on Gram. It is not a general list of cooking software, recipe managers or recipe websites.
+The list therefore has two scopes:
+
+1. **Core Gram ecosystem:** resources that use, produce, parse, transform or process Gram recipes, or that document Gram. They help people write, edit, validate, publish, exchange or cook from recipes written in Gram, and help developers build on Gram.
+2. **Related ecosystem:** formats, specifications and applications that do not necessarily support Gram but make structured recipes portable across applications: structured recipe exchange, decentralized publishing, discovery and indexing, federation, cross-application interoperability, provenance and collaborative reuse. They go into the Related Formats and Recipe Federation and Interoperability sections, whose notes say that they are not Gram projects.
+
+The list stays Awesome Gram. It is not a general list of cooking software, recipe managers, recipe websites, fediverse software or AT Protocol tooling.
 
 | In scope | Out of scope |
 | --- | --- |
-| An application that reads or writes `.gram` files | A recipe manager with no Gram support |
+| An application that reads or writes `.gram` files | A recipe manager with no Gram support and no open recipe exchange |
 | An editor extension, parser or library for Gram | A plugin idea or roadmap item that is not usable yet |
 | A cookbook or recipe collection written in Gram | A recipe website that does not show its use of Gram |
 | A tutorial, article or talk about Gram | A general cooking or nutrition article |
 | A format or standard that Gram tools import or export | A format with no practical link to Gram |
+| A published specification or working application for exchanging, publishing, indexing or federating structured recipes | A fediverse server or client, AT Protocol library or infrastructure, social network, publishing platform or feed reader with no recipe-specific function |
 
 ## Inclusion criteria
 
 A resource is generally included when it:
 
-- has a clear, verifiable relationship with Gram;
+- has a clear, verifiable relationship with Gram, or, for the related ecosystem, a concrete role in exchanging, publishing, indexing or federating structured recipes, shown by working functionality or a publicly documented specification;
 - is publicly accessible, without an account or a private invitation;
 - provides usable functionality or valuable documentation today;
 - has enough documentation to understand what it does;
@@ -42,7 +48,9 @@ The list does not include:
 - empty repositories, placeholders and unimplemented roadmap ideas;
 - unmodified forks, duplicate mirrors and generated repositories that add nothing;
 - abandoned projects that no longer have practical or historical value;
-- recipe managers or websites with no demonstrated Gram support;
+- recipe managers or websites with no demonstrated Gram support, unless they implement an open recipe exchange, publishing or federation mechanism;
+- generic protocols, servers, clients and libraries (ActivityPub, AT Protocol, RSS and Atom) without a recipe-specific implementation or specification: they can be named in a section note instead;
+- related projects whose interoperability with structured recipes is only speculative;
 - marketing-only pages, affiliate links and SEO content;
 - private resources, or anything that requires an account to see;
 - features that a project only plans, or claims without evidence.
@@ -87,7 +95,7 @@ Each entry is a single line:
 - Start the description with a capital letter and end it with a period.
 - Describe what the resource does and what makes it different, in one sentence. Do not repeat the project name.
 - Write your own description instead of copying the project's tagline.
-- Stay factual: no promotional language, no superlatives, no unverified performance or compatibility claims. Do not claim full support of the Gram language unless the project demonstrates it.
+- Stay factual: no promotional language, no superlatives, no unverified performance or compatibility claims. Do not claim full support of the Gram language unless the project demonstrates it, and never imply that a related project supports Gram unless that support is publicly documented or demonstrable. Describe the format or protocol it actually supports.
 - Do not add star counts, download counts, dates, badges or other information that changes over time.
 
 ## Category selection
@@ -105,11 +113,12 @@ Choose the category by what a reader wants to do, not by the technology used.
 | Cookbooks and Recipe Collections | Published cookbooks and repositories of real-world `.gram` recipes |
 | Articles and Tutorials | Articles, tutorials and talks about Gram |
 | Community | Places to ask questions, discuss and contribute |
-| Related Formats | Other recipe formats and standards that Gram tools import or export |
+| Related Formats | Other recipe formats and standards that Gram tools import or export, or that matter to Gram users (related ecosystem) |
+| Recipe Federation and Interoperability | Specifications and applications that publish, index, exchange or federate structured recipes over open protocols, whether or not they support Gram yet (related ecosystem) |
 
 The list links to the main entry points of the official documentation, not to each of its pages. Entry points are the documentation home, the first tutorial, the syntax cheatsheet and the page that documents each official tool, editor setup or package. Individual how-to guides, explanations and other reference pages are reached from the documentation itself. Its value lies in what exists outside the Gram repositories.
 
-Each section says whether its entries are official resources maintained by the Gram project or community projects. When the first community resource joins a section that only holds official resources, the note of the section is updated to say which entries are official.
+Each section says whether its entries are official resources maintained by the Gram project, community projects or related projects that are not part of the Gram ecosystem. When the first community resource joins a section that only holds official resources, the note of the section is updated to say which entries are official.
 
 Each resource appears once. When a project fits several categories, use the one that matches its main purpose. A new category is created only when at least two or three resources need it; there are no empty categories. For example, an Importers and Converters category, distinct from Publishing, will be created once there are tools that convert other formats to Gram.
 

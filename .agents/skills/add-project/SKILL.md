@@ -1,12 +1,13 @@
 ---
 name: add-project
 description: >-
-  Add a resource (repository, application, website, library, cookbook or
-  article) to the Awesome Gram list, or handle an "Add a resource" issue. Use it
-  for requests such as "Add <repository URL> to the list".
-  It inspects the resource, checks its relevance to Gram, public access,
-  duplicates and canonical URL, picks a category, writes a factual English
-  description, edits README.md and runs the checks.
+  Add a resource (repository, application, website, library, cookbook, article
+  or recipe interoperability project) to the Awesome Gram list, or handle an
+  "Add a resource" issue. Use it for requests such as "Add <repository URL> to
+  the list". It inspects the resource, checks its relevance to Gram or to recipe
+  interoperability, public access, duplicates and canonical URL, picks a
+  category, writes a factual English description, edits README.md and runs the
+  checks.
 ---
 
 # Add a resource to Awesome Gram
@@ -19,7 +20,9 @@ Open the URL and read the README or main page, not only its one-line description
 
 ## 2. Determine its relevance to Gram
 
-Look for evidence: `.gram` files, a dependency on `@gram-lang/*` packages, code that parses Gram, or an explicit public statement. Rule out the usual false positives (unit of mass, n-grams, Telegram, TON "GRAM", the unrelated `@gram-data/*` graph notation). If you find no evidence, stop and report that the resource is out of scope.
+Look for evidence: `.gram` files, a dependency on `@gram-lang/*` packages, code that parses Gram, or an explicit public statement. Rule out the usual false positives (unit of mass, n-grams, Telegram, TON "GRAM", the unrelated `@gram-data/*` graph notation).
+
+Without Gram evidence, check whether it belongs to the related ecosystem defined in `CONTRIBUTING.md#scope`: a published specification or a working application that exchanges, publishes, indexes or federates structured recipes. Read the specification or the code that implements the exchange, and note which formats and protocols it supports today. A generic fediverse, AT Protocol or feed tool, or a recipe manager without an open exchange mechanism, is out of scope. If it fits neither scope, stop and report that the resource is out of scope.
 
 ## 3. Check public accessibility
 
@@ -39,7 +42,7 @@ Use the category table in `CONTRIBUTING.md#category-selection`. Each section say
 
 ## 7. Write the description
 
-One English sentence that starts with a capital letter and ends with a period. Say what it does and what sets it apart; mention the language of the recipes when it is not English; state real limitations (experimental, partial language support). Archived or unmaintained projects do not go into `README.md`; see `CONTRIBUTING.md#experimental-archived-and-unmaintained-resources`. Check the license before calling it open source. No marketing words, no stars, no dates, nothing copied from the project's tagline.
+One English sentence that starts with a capital letter and ends with a period. Say what it does and what sets it apart; mention the language of the recipes when it is not English; state real limitations (experimental, partial language support). For a related project, name the format or protocol it supports and never suggest Gram support that is not publicly documented or demonstrable. Archived or unmaintained projects do not go into `README.md`; see `CONTRIBUTING.md#experimental-archived-and-unmaintained-resources`. Check the license before calling it open source. No marketing words, no stars, no dates, nothing copied from the project's tagline.
 
 ## 8. Edit the README
 

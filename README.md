@@ -2,7 +2,9 @@
 
 [Gram](https://gram-lang.org) is a plain-text language for writing recipes. A `.gram` file annotates ingredients, cookware, durations, temperatures and intermediate preparations inside ordinary sentences, and the Gram compiler turns it into structured JSON that tools use to scale quantities, aggregate shopping lists, plan cooking sessions backward from a serving time and estimate nutrition.
 
-Gram is young and still evolving. Resources maintained by the Gram project are listed in the sections marked as official; every other section lists community projects, which may support only part of the language.
+Gram is young and still evolving. Resources maintained by the Gram project are marked as official, and community projects may support only part of the language.
+
+This list focuses on Gram and its ecosystem. It also includes selected open standards, protocols and applications that enable recipe portability, decentralized publishing, discovery and federation. These related projects, in the last sections, do not need to support Gram, and their entries state their current level of Gram support.
 
 ## Contents
 
