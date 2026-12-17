@@ -19,6 +19,7 @@ This list focuses on Gram and its ecosystem. It also includes selected open stan
 - [Articles and Tutorials](#articles-and-tutorials)
 - [Community](#community)
 - [Related Formats](#related-formats)
+- [Recipe Federation and Interoperability](#recipe-federation-and-interoperability)
 
 ## Start by Use Case
 
@@ -39,6 +40,8 @@ Each use case names the sections of this list to read first.
 **Importing or exporting recipes:** Schema.org Recipe under Related Formats, which `gram import` reads, and the renderer under Libraries and SDKs for HTML and Markdown output.
 
 **Building an integration:** the packages under Libraries and SDKs, including the module package for recipes split across files with `@use`, and the conformance suite under Developer Tools.
+
+**Sharing recipes across applications and servers:** the specifications and applications under Recipe Federation and Interoperability, which exchange structured recipes but do not read Gram yet.
 
 **Contributing to Gram:** the forge and the channels under Community.
 
@@ -130,6 +133,12 @@ Each use case names the sections of this list to read first.
 
 - [Cooklang](https://cooklang.org) - Lightweight plain-text recipe markup that inspired the first Gram syntax, with its own applications and ecosystem.
 - [Schema.org Recipe](https://schema.org/Recipe) - Structured data vocabulary published by recipe websites, which `gram import` and some projects in this list read to create `.gram` files.
+
+## Recipe Federation and Interoperability
+
+*Related projects, not Gram projects: none of them reads or writes Gram today. They publish, index or federate structured recipes over open protocols such as ActivityPub, AT Protocol and Atom or RSS feeds, which makes them concrete targets for future Gram import and export.*
+
+- [Cookifed](https://cookifed.dev/) - AGPL-licensed, self-hostable recipe notebook and cooking tracker whose instances share recipes over ActivityPub, with a documented REST API but no documented import or export of a structured recipe format.
 
 ## Contributing
 
