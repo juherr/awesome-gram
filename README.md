@@ -104,6 +104,7 @@ Each use case names the sections of this list to read first.
 - [Cookbook](https://github.com/antoinelucasfra/cookbook-web) - French and English cookbook website built with Quarto and gram-quarto, with an ingredient database for nutrition and a page that drafts Gram from pasted recipes.
 - [nagromc/recipes](https://github.com/nagromc/recipes) - French-language recipes exported to HTML with `gram export` in a GitHub Actions workflow and published on GitHub Pages, with a mise configuration that installs the official CLI.
 - [Recettes](https://github.com/mathieuouillon/recettes) - French-language recipe site built with Jekyll through the official CLI pipeline, with shared base recipes and recipe variants.
+- [Thblink1995/recipes](https://github.com/Thblink1995/recipes) - French-language recipes committed through the Git synchronization of GramCookbook, most imported from recipe websites and annotated with ingredients and quantities only.
 
 ## Articles and Tutorials
 
