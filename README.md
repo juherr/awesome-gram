@@ -28,6 +28,8 @@ Each use case names the sections of this list to read first.
 
 **Writing a first recipe:** the tutorial under Articles and Tutorials, then an editor from Editors and IDEs.
 
+**Installing the tools:** the Gram CLI under Developer Tools, which also lists a community Nix derivation.
+
 **Validating a recipe:** `gram check` from the Gram CLI, or live diagnostics from the Gram language server, both under Developer Tools, which also holds the content contract of CookiGram for recipes written for that application.
 
 **Publishing a cookbook:** the tools under Publishing, and the build setups of the projects under Cookbooks and Recipe Collections.
@@ -65,6 +67,7 @@ Each use case names the sections of this list to read first.
 - [CookiGram Contract](https://github.com/CookiGram/cookigram-contract) - Versioned specification, JSON schemas and Python validator for the content that CookiGram builds, adding application-specific rules such as required front matter fields and ingredient provenance on top of Gram; it is not the language specification.
 - [Gram CLI](https://gram-lang.org/docs/reference/tooling/cli/) - Command-line tool, published on npm as `@gram-lang/cli`, to check, format, build, scale, plan, print and import recipes.
 - [Gram language server](https://gram-lang.org/docs/reference/tooling/language-server/) - Standard Language Server Protocol implementation, published on npm as `@gram-lang/language-server`.
+- [Gram Nix derivation](https://github.com/Guekka/nixos-server/blob/main/pkgs/gram/default.nix) - Nix package that builds the Gram CLI from a pinned source revision, published as an output of a personal NixOS configuration flake and not in Nixpkgs, where the `gram` package is an unrelated code editor.
 - [tree-sitter-gram](https://git.gram-lang.org/gram-lang/tree-sitter-gram) - Tree-sitter grammar and highlight queries used for Neovim, Helix and Zed.
 
 ## Libraries and SDKs
