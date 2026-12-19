@@ -96,6 +96,7 @@ Each use case names the sections of this list to read first.
 
 *Community projects.*
 
+- [astro-gram](https://github.com/juherr/astro-gram) - Astro content loader and components that compile `.gram` files, `@use` imports included, at build time with the official packages and render them as static HTML with Schema.org Recipe structured data.
 - [gram-quarto](https://github.com/antoinelucasfra/gram-quarto) - Quarto extension that compiles Gram code blocks and shortcodes at render time into recipe pages with several scales, a cook mode and nutrition metadata.
 
 ## Cookbooks and Recipe Collections
