@@ -37,7 +37,7 @@ Each use case names the sections of this list to read first.
 
 **Cooking from a phone or tablet, or self-hosting a recipe reader:** the projects under Recipe Applications.
 
-**Importing or exporting recipes:** Schema.org Recipe under Related Formats, which `gram import` reads, and the renderer under Libraries and SDKs for HTML and Markdown output.
+**Importing or exporting recipes:** Schema.org Recipe under Related Formats, which `gram import` reads, gram-convert under Developer Tools for Schema.org, HTML and WordPress conversions, and the renderer under Libraries and SDKs for HTML and Markdown output.
 
 **Building an integration:** the packages under Libraries and SDKs, including the module package for recipes split across files with `@use`, and the conformance suite under Developer Tools.
 
@@ -71,6 +71,7 @@ Each use case names the sections of this list to read first.
 - [Gram CLI](https://gram-lang.org/docs/reference/tooling/cli/) - Command-line tool, published on npm as `@gram-lang/cli`, to check, format, build, scale, plan, print and import recipes.
 - [Gram language server](https://gram-lang.org/docs/reference/tooling/language-server/) - Standard Language Server Protocol implementation, published on npm as `@gram-lang/language-server`.
 - [Gram Nix derivation](https://github.com/Guekka/nixos-server/blob/main/pkgs/gram/default.nix) - Nix package that builds the Gram CLI from a pinned source revision, published as an output of a personal NixOS configuration flake and not in Nixpkgs, where the `gram` package is an unrelated code editor.
+- [gram-convert](https://github.com/juherr/gram-convert) - Command-line converter and libraries that import Schema.org Recipe JSON-LD and HTML recipe fragments into Gram with English or French ingredient parsing, export a Gram recipe and its `@use` imports as Schema.org JSON-LD, and migrate a WordPress cooking blog export to a corpus of `.gram` recipes and articles, reporting every loss instead of guessing missing data; it is at an early stage and runs from source.
 - [tree-sitter-gram](https://git.gram-lang.org/gram-lang/tree-sitter-gram) - Tree-sitter grammar and highlight queries used for Neovim, Helix and Zed.
 
 ## Libraries and SDKs
